@@ -1,0 +1,58 @@
+{
+  "title": "A Teacher-Confirmed Record",
+  "description": "Zoom connection records and the teacher's lesson notes both feed a confirmed teaching record. Neither input replaces the other.",
+  "canvas": {
+    "width": 1200,
+    "height": 460
+  },
+  "layout": {
+    "type": "manual",
+    "card_width": 360,
+    "card_height": 110
+  },
+  "nodes": [
+    {
+      "id": "zoom",
+      "title": "Zoom Connection Records",
+      "subtitle": "Join, leave and reconnect",
+      "icon": "video",
+      "color": "blue",
+      "x": 40,
+      "y": 70
+    },
+    {
+      "id": "teacher",
+      "title": "Teacher Lesson Notes",
+      "subtitle": "Content, rounds and checks",
+      "icon": "user",
+      "color": "blue",
+      "x": 40,
+      "y": 270
+    },
+    {
+      "id": "record",
+      "title": "Confirmed Teaching Record",
+      "subtitle": "Attendance and Klassenbuch",
+      "icon": "document",
+      "color": "green",
+      "x": 800,
+      "y": 170
+    }
+  ],
+  "edges": [
+    {
+      "from": "zoom",
+      "to": "record",
+      "route": "step",
+      "from_anchor": "right",
+      "to_anchor": "left_top"
+    },
+    {
+      "from": "teacher",
+      "to": "record",
+      "route": "step",
+      "from_anchor": "right",
+      "to_anchor": "left_bottom"
+    }
+  ]
+}
