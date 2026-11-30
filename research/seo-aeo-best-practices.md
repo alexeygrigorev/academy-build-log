@@ -6,7 +6,7 @@ How to read the evidence:
 
 - Evidence strength: Strong = official docs or a large data study. Medium = credible practitioner study or case study. Weak = anecdote or vendor claim.
 - Almost all AI citation and conversion studies use US and B2B software data. None of them measures German voucher courses.
-- Live site facts come from HTTP requests to datatalks.club and academy.datatalks.club on 15 November 2026.
+- Live site facts come from HTTP requests to datatalks.club and datatalks.club/academy/ on 15 November 2026.
 
 ## Summary: top 10 practices, ranked by expected impact for us
 
@@ -263,7 +263,7 @@ The Tim Soulo X post says LLMs reject Reddit more than 90% of the time. Dan Petr
 
 ### 2.1 Replace the stub pages with server-side 301 redirects
 
-**Do.** Serve an HTTP 301 from every `academy.datatalks.club` path to the matching `/academy/` path. Keep it for at least a year.
+**Do.** Use `https://datatalks.club/academy/` as the only Academy URL.
 
 **Evidence.**
 
@@ -273,7 +273,7 @@ The Tim Soulo X post says LLMs reject Reddit more than 90% of the time. Dan Petr
 
 **Strength.** Strong (official Google docs).
 
-**For us.** What the old host returns today (checked 15 Nov 2026): `https://academy.datatalks.club/agentic-engineering/` answers HTTP 200 from GitHub Pages with a 606-byte page that contains a canonical link to the new URL, a `location.replace` script and a zero-second meta refresh. `https://academy.datatalks.club/sitemap.xml` returns the same HTML stub instead of XML or a redirect. So these are not HTTP 301s yet.
+**For us.** What the old host returns today (checked 15 Nov 2026): `https://datatalks.club/academy/agentic-engineering/` answers HTTP 200 from GitHub Pages with a 606-byte page that contains a canonical link to the new URL, a `location.replace` script and a zero-second meta refresh. `https://datatalks.club/academy/sitemap.xml` returns the same HTML stub instead of XML or a redirect. So these are not HTTP 301s yet.
 
 For Google this setup works, because an instant meta refresh counts as permanent. For other crawlers it is unknown. The fix is small: point the `academy` DNS record at something that can answer with a 301, for example the CDN that already serves the new pages.club (a redirect function for that host name) or a redirect rule at the DNS provider. Then check with `curl -I` that each old path returns `301` and a `Location` header. All Meetup descriptions, emails and saved copy should carry the new URLs so that people do not depend on the redirect.
 
@@ -285,7 +285,7 @@ For Google this setup works, because an instant meta refresh counts as permanent
 
 **Strength.** Strong for the quoted rules. The exact case of a subdomain to subfolder move is not documented.
 
-**For us.** The old subdomain had no indexed pages and no backlinks in Moz on 15 November ([domain plan](domain-and-seo-plan.md)), so there is almost nothing to transfer. If you try the tool, you need a verified property for `https://academy.datatalks.club/`, and its pre-checks may reject a host that does not send a 301. That is one more reason to fix 2.1 first.
+**For us.** The old subdomain had no indexed pages and no backlinks in Moz on 15 November ([domain plan](domain-and-seo-plan.md)), so there is almost nothing to transfer. If you try the tool, you need a verified property for `https://datatalks.club/academy/`, and its pre-checks may reject a host that does not send a 301. That is one more reason to fix 2.1 first.
 
 ### 2.3 Canonicals, sitemap and Search Console
 

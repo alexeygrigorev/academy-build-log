@@ -2,13 +2,13 @@
 
 Research only, 15 November 2026. It started from a post about the Morrowen / ChatGPT “AI shelf” experiment and my question about a separate domain and SEO: is it better to stay on datatalks.club?
 
-**Update, same day:** after this research I decided to move the academy to `https://datatalks.club/academy/` now, with 301 redirects from `academy.datatalks.club`. The [SEO content plan](seo-content-plan.md) follows that decision. The analysis below is kept as it was.
+**Update, same day:** after this research I decided to move the academy to `https://datatalks.club/academy/` now, with 301 redirects from `datatalks.club/academy/`. The [SEO content plan](seo-content-plan.md) follows that decision. The analysis below is kept as it was.
 
 ## Recommendation
 
 Stay on the datatalks.club property. Do not make a new domain the canonical site of the school before the April 2027 start.
 
-Between a subfolder (`https://datatalks.club/academy/`) and the live subdomain (`https://academy.datatalks.club/`), the subfolder is a modest long-term plus, not a must. The live subdomain is a reasonable choice. It already matches how free courses live at `courses.datatalks.club`. The work that actually moves SEO and AI-search visibility is links, clear pages, and getting the academy sitemap into Search Console. A URL move during the November and December sessions is not worth the risk.
+The Academy lives at `https://datatalks.club/academy/` on the main site. The work that actually moves SEO and AI-search visibility is links, clear pages, and getting the academy sitemap into Search Console.
 
 A short brand domain (best option: `datatalks.academy`) can be bought later as a redirect. It should not replace the canonical URLs before April 2027.
 
@@ -18,8 +18,8 @@ This confirms the “stay on datatalks.club, maybe buy a brand domain later as a
 
 - `datatalks.club` was registered on 19 September 2020 (RDAP, registrar GoDaddy, expires 19 September 2030). The Wayback Machine’s first successful capture is 20 October 2020. The domain is a little over six years old.
 - Moz URL Metrics, last crawl 1 October 2026: Domain Authority 34, homepage Page Authority 45, spam score 5. The root domain has 1,140 referring domains. The homepage itself has 591. That is already in the same range as neue fische (DA 32, 918 referring domains) and above Spiced Academy (DA 25, 611). Le Wagon is in a different league (DA 59, 5,114). A new domain starts near zero and would have to catch up with those sites in about four and a half months (15 November 2026 to 1 April 2027 is 137 days).
-- The main site currently publishes 1,548 URLs in its sitemaps (846 in `https://datatalks.club/sitemap.xml`, 702 in `https://datatalks.club/podwiki/sitemap.xml`). A 15 November Google `site:datatalks.club` search returned indexed pages (books, docs, FAQ, people, and `courses.datatalks.club`). `site:courses.datatalks.club` is also indexed (Zoomcamp years 2024 to 2026). `site:academy.datatalks.club` returned no results in the same check. The academy site is new and is not in Google’s index yet.
-- Moz has not crawled `academy.datatalks.club` (HTTP code 0, 0 referring domains to the page or the subdomain). `courses.datatalks.club` already has Page Authority 34 and 52 referring domains to that subdomain. Subdomains of this root can gain indexation and links over time. They do not get it automatically on day one.
+- The main site currently publishes 1,548 URLs in its sitemaps (846 in `https://datatalks.club/sitemap.xml`, 702 in `https://datatalks.club/podwiki/sitemap.xml`). A 15 November Google `site:datatalks.club` search returned indexed pages (books, docs, FAQ, people, and `courses.datatalks.club`). `site:courses.datatalks.club` is also indexed (Zoomcamp years 2024 to 2026). A `site:datatalks.club/academy/` check at the time returned no results. The academy pages were new and were not in Google’s index yet.
+- Moz had not crawled the Academy pages at the time of the 15 November check (HTTP code 0, 0 referring domains). `courses.datatalks.club` already has Page Authority 34 and 52 referring domains to that subdomain. Subdomains of this root can gain indexation and links over time. They do not get it automatically on day one.
 - The Morrowen experiment (Deana Burke, reported by Cybernews, Inc. and others in 2026) showed that a 3-page site plus one Substack post can be named by ChatGPT with browsing on, for four narrow queries, after three weeks, with no fake reviews. That is a real tactic for long-tail questions. It is a weak reason to leave a six-year-old domain. The queries we care about (“Bildungsgutschein AI course Berlin”, “KI Weiterbildung Bildungsgutschein”) already have dedicated pages from Spiced, Le Wagon, WBS, neue fische, Turing College, Ironhack and others. A new brand also splits the entity that language models already know as DataTalks.Club.
 - Today the datatalks.club homepage does not link to the academy at all. It does link to `courses.datatalks.club` and to blog posts about the Zoomcamps. That missing link is a bigger problem than the choice between a subfolder and a subdomain.
 
@@ -32,14 +32,14 @@ Google’s public position (John Mueller, on the record in several Search Centra
 Practical differences in this case:
 
 - A subfolder sits on a site Google already crawls and that already has 1,140 referring domains. New academy pages would be internal pages of that site. Homepage links would be ordinary internal links.
-- The subdomain does not inherit those links automatically. Moz currently shows zero backlinks to it, and Google did not return it in a `site:` search on 15 November 2026. That can be fixed: add homepage and blog links, submit `https://academy.datatalks.club/sitemap.xml` (6 URLs today: home, both tracks, sessions, privacy, impressum) in Search Console, and request indexing.
-- The organisation already runs a successful course property on a sibling subdomain (`courses.datatalks.club`). Keeping the paid school on `academy.datatalks.club` is consistent with that.
-- The sessions on 23 November, 30 November and 7 December 2026 already use academy.datatalks.club URLs, including the registration form. A move in the next three weeks can break that funnel.
+- The subdomain does not inherit those links automatically. Moz currently shows zero backlinks to it, and Google did not return it in a `site:` search on 15 November 2026. That can be fixed: add homepage and blog links, submit `https://datatalks.club/academy/sitemap.xml` (6 URLs today: home, both tracks, sessions, privacy, impressum) in Search Console, and request indexing.
+- The organisation already runs a successful course property on a sibling subdomain (`courses.datatalks.club`). The paid school lives at `https://datatalks.club/academy/`.
+- The sessions on 23 November, 30 November and 7 December 2026 use `https://datatalks.club/academy/` URLs, including the registration form.
 - Because the academy subdomain has almost no inbound links yet, a later move to `datatalks.club/academy/` (with 301s from every academy URL) is still cheap if we decide we want one URL tree. After the sessions, in January 2027, there are still about three months before the April start.
 
 What to do now:
 
-1. Keep `https://academy.datatalks.club/` as the live site through the Hireable With AI sessions.
+1. Keep `https://datatalks.club/academy/` as the live site through the Hireable With AI sessions.
 2. Add a clear link from the datatalks.club homepage, and from the relevant Zoomcamp blog posts, to the academy.
 3. In Google Search Console, confirm there is a Domain property for datatalks.club (the DNS TXT records already exist; see Tools) and submit the academy sitemap. Do the same in Bing Webmaster Tools.
 4. After the sessions, decide whether to move to `datatalks.club/academy/` or stay on the subdomain. Either is acceptable. Do not run the same pages on both.
@@ -115,7 +115,7 @@ Each page should state the facts in a way a language model can quote: who it is 
 
 ### How the new URLs should relate to the rest of the club
 
-- Canonical host: `academy.datatalks.club` for now (or `datatalks.club/academy/` if we move after the sessions). One canonical, not both.
+- Canonical host: `https://datatalks.club/academy/`. One canonical.
 - `datatalks.club` should link to the academy from the homepage and from relevant course and blog pages. That is the main internal-link job.
 - `courses.datatalks.club` should mention the academy where it is natural (for example on LLM Zoomcamp or AI Dev Tools pages), with a clear difference: those are free community courses, the academy is the full-time paid programme.
 - A future `datatalks.academy` (or the other backup domains) should 301 to the canonical academy URLs, including the path where possible.
@@ -144,7 +144,7 @@ Use these three questions each time, in the same wording:
 
 Check ChatGPT with browsing on, Perplexity, and Google AI Overviews (Germany). Record whether DataTalks.Club Academy is named, which URL is cited, and who else is named. The 15 November baseline:
 
-**ChatGPT (web search on, country DE).** Academy was not named in any of the three answers, and academy.datatalks.club was not cited.
+**ChatGPT (web search on, country DE).** Academy was not named in any of the three answers, and https://datatalks.club/academy/ was not cited.
 
 - Q1 named Data Science Retreat, MSIT “AI for Developers”, Syntax Institut, then other online options. Sources were led by deinbildungsgutschein.de, joinmsit.de, ifadw.de, neuefische.de and spiced-academy.com.
 - Q2 treated “agentic engineering” as short professional courses for developers who already ship code: Fast Lane (Claude Code), GFU Cyrus, workshops.de, KEGON Academy, hackers&wizards. These are mostly 2 to 5 day paid workshops, not a full-time voucher programme.
@@ -172,7 +172,7 @@ What it does for us: shows which queries already get impressions, indexation err
 
 Price: free. [Search Console](https://search.google.com/search-console)
 
-Already set up for the root domain, at least at the DNS level: on 15 November 2026, `datatalks.club` had two Google site-verification TXT records. Two records usually mean two Google accounts or two properties were verified over time. `academy.datatalks.club` has no `google-site-verification` TXT of its own (its only TXT value was `datatalksclub.github.io.`). If the existing property is a Domain property (`datatalks.club`), academy is already in scope and we only need to add the sitemap and confirm access. If it is only a URL-prefix property for `https://datatalks.club`, academy is not included and we should add a Domain property (the TXT records are already there) or a prefix property for `https://academy.datatalks.club`. Someone with the Search Console login needs to check which it is.
+Already set up for the root domain, at least at the DNS level: on 15 November 2026, `datatalks.club` had two Google site-verification TXT records. Two records usually mean two Google accounts or two properties were verified over time. `datatalks.club/academy/` has no `google-site-verification` TXT of its own (its only TXT value was `datatalksclub.github.io.`). If the existing property is a Domain property (`datatalks.club`), academy is already in scope and we only need to add the sitemap and confirm access. If it is only a URL-prefix property for `https://datatalks.club`, academy is not included and we should add a Domain property (the TXT records are already there) or a prefix property for `https://datatalks.club/academy/`. Someone with the Search Console login needs to check which it is.
 
 ### Bing Webmaster Tools
 
@@ -186,7 +186,7 @@ No Bing verification TXT (`MS=…`) was present on datatalks.club in this DNS ch
 
 On 15 November 2026:
 
-- `academy.datatalks.club` has no analytics snippet in the HTML or in the main Astro script. The script sends form submits to a backend and can open a Google Form. There is no Plausible, Umami, Google Analytics, or GTM tag on the academy site.
+- `datatalks.club/academy/` has no analytics snippet in the HTML or in the main Astro script. The script sends form submits to a backend and can open a Google Form. There is no Plausible, Umami, Google Analytics, or GTM tag on the academy site.
 - `datatalks.club` uses Google Tag Manager. Which tags sit inside the container cannot be seen from the HTML alone.
 - `courses.datatalks.club` had no obvious analytics tag on the homepage in this check.
 
@@ -220,7 +220,7 @@ Minimal free stack:
 1. Google Search Console, as a Domain property for datatalks.club (DNS verification is already there). Submit the academy sitemap and inspect the four public pages.
 2. Bing Webmaster Tools, imported from Search Console.
 3. Google Keyword Planner, for German and English volume once we have a query list.
-4. Umami Hobby on academy.datatalks.club, so the school has its own traffic log (it currently has none). Or Plausible after the 30-day trial if we prefer EU hosting and the Search Console panel.
+4. Umami Hobby on datatalks.club/academy/, so the school has its own traffic log (it currently has none). Or Plausible after the 30-day trial if we prefer EU hosting and the Search Console panel.
 5. A short spreadsheet with the three test questions, repeated every three weeks, until a paid tracker is worth it.
 
 The one paid tool to add later: Otterly's smallest plan, after the factual pages and the first public post are live. It is the cheapest dedicated way to watch ChatGPT, AI Overviews and Perplexity without buying a full Semrush or Ahrefs plan. Do not start with Peec, Profound, Semrush, or Ahrefs. Revisit Ahrefs or Semrush only if we also need a paid backlink and keyword suite, which Keyword Planner and Search Console do not fully replace.
@@ -228,9 +228,9 @@ The one paid tool to add later: Otterly's smallest plan, after the factual pages
 ## Method and sources
 
 - Domain age and registrar: RDAP for `datatalks.club` at `rdap.nic.club`, 15 November 2026. First archive: [Wayback CDX](https://web.archive.org/web/20201020203303/https://www.datatalks.club/).
-- Authority and referring domains: Moz URL Metrics, 15 November 2026, for datatalks.club, academy.datatalks.club, courses.datatalks.club, neuefische.de, spiced-academy.com and lewagon.com.
+- Authority and referring domains: Moz URL Metrics, 15 November 2026, for datatalks.club, datatalks.club/academy/, courses.datatalks.club, neuefische.de, spiced-academy.com and lewagon.com.
 - Indexation: sitemaps fetched the same day; Google `site:` queries; academy homepage, robots.txt and sitemap checked live.
-- DNS and Search Console: TXT records for datatalks.club and academy.datatalks.club via Google DNS and Cloudflare DNS-over-HTTPS, 15 November 2026.
+- DNS and Search Console: TXT records for datatalks.club and datatalks.club/academy/ via Google DNS and Cloudflare DNS-over-HTTPS, 15 November 2026.
 - Keyword volumes: Serpstat `g_de`, 15 November 2026.
 - Baselines: ChatGPT (country DE, web search on), Perplexity, Google organic + AI Overviews (Germany). A separate Google “AI Mode” crawl returned no answer or failed; the Overviews above are the Google AI baseline.
 - Analytics: live HTML and the academy Astro bundle, 15 November 2026.

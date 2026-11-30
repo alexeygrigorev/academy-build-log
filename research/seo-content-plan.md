@@ -8,13 +8,13 @@ Action plan after two decisions: move to `datatalks.club/academy` and show both 
 
 ## Priorities
 
-1. Move the canonical site to `https://datatalks.club/academy/` now, with 301s from every `academy.datatalks.club` URL. Put both course pages live as existing programs, no active cohort, "Join the Waitlist", plus the approved instructor line on home and both course pages.
+1. Keep the canonical site at `https://datatalks.club/academy/`. Put both course pages live as existing programs, no active cohort, "Join the Waitlist", plus the approved instructor line on home and both course pages.
 2. Publish the factual set in English: home, two course pages, Hireable With AI sessions, and a short FAQ. The only German page is the Bildungsgutschein guide. Then one public post in English (blog, newsletter, LinkedIn) that states the same facts and links to the waitlists and to the German voucher page.
 3. Measure weekly: Monday AI-search check (ChatGPT, Perplexity, Google AI Overviews) with the three baseline questions; Search Console; Umami; confirmed waitlist leads by source.
 
 ## Site structure
 
-Canonical host: `https://datatalks.club/academy/`. One canonical, not both. Redirect `https://academy.datatalks.club/*` to the matching `/academy/` path. Update Meetup, emails, and copy-bank links in the same pass. Link to the academy from the datatalks.club homepage and from relevant Zoomcamp pages.
+Canonical host: `https://datatalks.club/academy/`. One canonical. Update Meetup, emails, and copy-bank links in the same pass. Link to the academy from the datatalks.club homepage and from relevant Zoomcamp pages.
 
 All pages below are in English, except the Bildungsgutschein guide.
 

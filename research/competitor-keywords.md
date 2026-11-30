@@ -72,7 +72,7 @@ What the table says:
 - datatalks.club is 12th of 23 by Moz DA. On Serpstat Domain Rank (37) it ties StackFuel and sits below Turing College (41) and neue fische (40).
 - The two providers disagree on neue fische: Moz puts datatalks.club ahead (34 against 32), Serpstat puts neue fische ahead (40 against 37, and 313 referring domains against 282). Treat the two as equal.
 - datatalks.club has a strong homepage (PA 45, above Spiced 39, neue fische 38, WBS Coding School 39) and far more external linking pages than any bootcamp (1,088,400), from a modest number of domains. That pattern usually comes from a few sites linking on many pages, so it should not be read as broad authority.
-- Domain authority is not page authority. The competitor pages that rank are years old with their own links. The Academy pages moved to `datatalks.club/academy/` on 15 Nov 2026 and have no measured page authority. The earlier Moz check in the [domain and SEO plan](domain-and-seo-plan.md) found zero referring domains to `academy.datatalks.club`.
+- Domain authority is not page authority. The competitor pages that rank are years old with their own links. The Academy pages moved to `datatalks.club/academy/` on 15 Nov 2026 and have no measured page authority. The earlier Moz check in the [domain and SEO plan](domain-and-seo-plan.md) found zero referring domains to `datatalks.club/academy/`.
 
 ### 3.2 Other Domains in the Live Top 3 of the Chosen Queries
 
@@ -471,7 +471,7 @@ Intent fit of the chosen set:
 
 ### 8.1 Search Console Setup
 
-1. Property: the Domain property for `datatalks.club` (covers `/academy/` and the old `academy.datatalks.club` host). Submit `https://datatalks.club/academy/sitemap.xml` if it is separate from the main sitemap.
+1. Property: the Domain property for `datatalks.club` (covers `/academy/`). Submit `https://datatalks.club/academy/sitemap.xml` if it is separate from the main sitemap.
 2. Report: Performance, Search results. Search type: Web.
 3. Metrics: turn on Total clicks, Total impressions, Average CTR and Average position.
 4. Date: Custom, the last full Monday to Sunday week. Use Compare to see the week before. Search Console data runs about 2 to 3 days behind, so on Monday the last complete week is ready by the afternoon; if Sunday is missing, run it Tuesday.
