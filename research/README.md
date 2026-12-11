@@ -15,6 +15,7 @@ Most notes are from 13 to 15 November 2026. New research goes here as it happens
 
 ## Interviews and Community Signals
 
+- [Discovery interview with a backend developer](backend-developer-interview-2026-12-11.md): how to teach architecture choices, practice hiring interviews, and help learners prepare for a meeting with an employment adviser.
 - [interviews.md](interviews.md): four discovery interviews, anonymized (roles only).
 - [reddit-discovery.md](reddit-discovery.md): the public Reddit posts I used to find interviewees, and why those subreddits.
 - [reddit-funding-threads.md](reddit-funding-threads.md): what people said on 15 November in those two threads about funding for experienced developers.
