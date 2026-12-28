@@ -1,5 +1,5 @@
 ---
-title: Academy Week 2026-W52: Curriculum Alignment and the Advisor Letter
+title: "Academy Week 2026-W52: Curriculum Alignment and the Advisor Letter"
 description: The decisions of 21 and 22 December 2026. The curriculum and the CERTQUA application now match, career goals are program requirements, a candidate got the program in writing for a January advisor meeting, and the substitute teacher CV joined the qualification package.
 ---
 
