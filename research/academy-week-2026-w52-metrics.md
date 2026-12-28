@@ -1,5 +1,5 @@
 ---
-title: Academy Week 2026-W52: Visits, Search and AI Visibility
+title: "Academy Week 2026-W52: Visits, Search and AI Visibility"
 description: The numbers of 21 to 27 December 2026. 959 visits and 12 registrations, 1,089 search impressions with 6 clicks, Perplexity down from 32 of 40 to 22 of 40, Google organic up from 9 of 40 to 20 of 40, and the 2027 promotion calendar with the academy buildathon push on 3 May 2027.
 ---
 
